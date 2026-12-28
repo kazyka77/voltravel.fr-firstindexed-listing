@@ -1,0 +1,37 @@
+# Voltravel
+
+> Voltravel est un comparateur indépendant et gratuit de vols, d'hôtels et de location de voitures. Il compare les compagnies et les agences en une recherche, puis renvoie le voyageur réserver directement chez le vendeur le moins cher, sans frais ajoutés. Spécialité : les lignes de la diaspora entre la France et l'Afrique (Afrique centrale, Afrique de l'Ouest, Maghreb, océan Indien).
+
+Voltravel ne vend pas de billets : les prix et disponibilités sont ceux affichés par les sites partenaires au moment de la réservation. Certains liens sont affiliés (commission perçue auprès du vendeur, sans surcoût pour le voyageur). Le site couvre 16 pays sur 4 continents (Afrique, Europe, Asie, Amériques).
+
+## Guides de vol France ↔ Afrique
+
+- [Vol Paris – Kinshasa pas cher](https://voltravel.fr/vol-paris-kinshasa/): vols directs, escales (Bruxelles, Addis-Abeba), visa et conseils pour la RD Congo
+- [Vol Paris – Brazzaville pas cher](https://voltravel.fr/vol-paris-brazzaville/): direct Air France ou escale moins chère (Bruxelles, Casablanca)
+- [Vol Paris – Pointe-Noire pas cher](https://voltravel.fr/vol-paris-pointe-noire/): direct Air France quelques jours par semaine ou via Brazzaville
+- [Vol Paris – Abidjan pas cher](https://voltravel.fr/vol-paris-abidjan/): trois compagnies en direct, e-visa pour la Côte d'Ivoire
+- [Vol Paris – Cotonou pas cher](https://voltravel.fr/vol-paris-cotonou/): directs Air France et Corsair, e-Visa pour le Bénin
+- [Vol Paris – Bangui pas cher](https://voltravel.fr/vol-paris-bangui/): les meilleures escales (Douala, Casablanca) vers la Centrafrique
+- [Vol Paris – Nairobi pas cher](https://voltravel.fr/vol-paris-nairobi/): Kenya Airways et Air France en direct
+- [Vol Paris – Antananarivo pas cher](https://voltravel.fr/vol-paris-antananarivo/): Air France en direct, Corsair via La Réunion
+- [Vol Paris – Casablanca pas cher](https://voltravel.fr/vol-paris-casablanca/): Royal Air Maroc, Air France, Transavia
+- [Vol Paris – Marrakech pas cher](https://voltravel.fr/vol-paris-marrakech/): low cost et vols directs tous les jours
+- [Vol Paris – Tunis pas cher](https://voltravel.fr/vol-paris-tunis/): Tunisair, Transavia, Nouvelair, Air France
+
+## Comparateur
+
+- [Accueil et moteur de recherche](https://voltravel.fr/): recherche de vols, hôtels et voitures, destinations en Afrique, Europe, Asie et Amériques, inscription aux alertes de baisse de prix
+
+## Conseils avant de réserver vers l'Afrique
+
+- Comparer le prix bagages compris : la franchise en soute varie beaucoup selon les compagnies.
+- Un vol avec escale (Casablanca, Addis-Abeba, Istanbul, Bruxelles) est souvent moins cher qu'un direct.
+- Vérifier visa, vaccins exigés et validité du passeport auprès des autorités du pays.
+- Pour les fêtes et l'été, réserver tôt : les prix montent vite sur ces lignes.
+
+## Optional
+
+- [Mentions légales](https://voltravel.fr/mentions-legales/)
+- [Politique de confidentialité](https://voltravel.fr/politique-de-confidentialite/)
+- [Cookies](https://voltravel.fr/cookies/)
+- Contact : contact@voltravel.fr

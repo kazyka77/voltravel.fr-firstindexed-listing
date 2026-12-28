@@ -1,0 +1,21 @@
+PLANNING DE PUBLICATION TIKTOK — @voltravel1
+Une publication par jour, entre 18 h et 21 h (ou le dimanche après-midi).
+
+Jour 1  : 01-kinshasa
+Jour 2  : 02-brazzaville
+Jour 3  : 03-abidjan
+Jour 4  : 04-cotonou
+Jour 5  : 05-pointe-noire
+Jour 6  : 06-casablanca
+Jour 7  : 07-bangui
+Jour 8  : 08-nairobi
+Jour 9  : 09-antananarivo
+Jour 10 : 10-tunis
+Jour 11 : 11-marrakech
+
+Pour chaque publication :
+1. TikTok → + → Importer → sélectionner les 7 images dans l'ordre (1 à 7)
+2. Ajouter un son tendance à faible volume
+3. Coller la légende (fichier legende-....txt du dossier)
+4. Divulgation du contenu → « Votre marque »
+5. Visibilité : Tout le monde → Publier
